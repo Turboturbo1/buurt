@@ -31,39 +31,42 @@ tijdens het gebruik opgehaald.
 3. Regels:
    - Alleen toekomstige evenementen (of vandaag).
    - Beschrijvingen in het Nederlands, HTML-entiteiten (`&amp;`) decoderen.
+   - Geen em- of en-dashes (`—`, `–`) in titels of beschrijvingen gebruiken;
+     schrijf in plaats daarvan een komma, dubbele punt, "tot" (bij reeksen als
+     "10 tot 25 km") of begin een nieuwe zin.
    - Privé-verhuur van clubhuizen (bruiloften, privéfeesten, "Feest <naam>",
      bridgeavonden van particulieren) overslaan; verenigingsactiviteiten zoals
      ALV's, cursussen, toernooien en sportdagen wél opnemen.
    - Als een bron onbereikbaar is of niets nieuws heeft: de bestaande events
      van die `org` uit het huidige `events.json` behouden (niet weggooien),
-     behalve events in het verleden — die mogen altijd weg.
+     behalve events in het verleden; die mogen altijd weg.
    - `src/data/events.js` (organisaties + eigen buurtevenementen) NIET wijzigen.
    - Valideer na afloop dat `public/events.json` geldige JSON is.
 
 ## Bronnen (org-key → aanpak)
 
-- `gemeente` — https://wassenaar.bestuurlijkeinformatie.nl/Calendar
+- `gemeente`: https://wassenaar.bestuurlijkeinformatie.nl/Calendar
   iBabs-omgeving; vergaderingen (raad + commissies) staan ook per maand op
   te vragen. Deeplinks: `https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/<guid>`.
-- `duindigt` — https://drafenrenbaanduindigt.eventgoose.com
+- `duindigt`: https://drafenrenbaanduindigt.eventgoose.com
   Eventgoose-ticketsite; events hebben deeplinks `/events/<id>`. Events die als
   "verschoven" naar een reeds verstreken datum staan gemarkeerd overslaan.
-- `svc08` — https://svc08.nl/agenda
+- `svc08`: https://svc08.nl/agenda
   Let op: jaartallen ontbreken op de site; leid ze af uit de huidige datum
   (maanden vóór de huidige maand horen bij het volgende jaar). "Walking
   Football" staat foutief als meerdaags genoteerd; alleen de startavond
   (19:30) opnemen.
-- `hrr` — https://hagueroadrunners.nl/evenementen/ én
+- `hrr`: https://hagueroadrunners.nl/evenementen/ én
   https://hagueroadrunners.nl/wedstrijden-3/ (wedstrijdkalender; wedstrijden
   hebben vaak een eigen externe site als deeplink).
-- `hgc` — https://hgc.nl/agendacf37df7d
-- `groengeel` — https://groengeel.nl/index.php?page=1_Agenda&sid=5
+- `hgc`: https://hgc.nl/agendacf37df7d
+- `groengeel`: https://groengeel.nl/index.php?page=1_Agenda&sid=5
   Blokkeert WebFetch (403); gebruik `curl` met een browser-User-Agent.
-  Geen deeplinks per event — gebruik de agenda-URL.
-- `graafwillem` — https://graafwillem.nl/jaarkalender
+  Geen deeplinks per event; gebruik de agenda-URL.
+- `graafwillem`: https://graafwillem.nl/jaarkalender
   Toont per seizoen; buiten het seizoen kan de lijst leeg zijn.
-- `wvbn` — https://wvbn.nl/agenda/ en https://wvbn.nl/events/
+- `wvbn`: https://wvbn.nl/agenda/ en https://wvbn.nl/events/
   WordPress; events hebben deeplinks `https://www.wvbn.nl/events/<slug>/`.
-- `vvw` — https://vriendenvanwassenaar.nl/category/agenda-vergaderingen/
+- `vvw`: https://vriendenvanwassenaar.nl/category/agenda-vergaderingen/
   WordPress-categorie met aankondigingen; de datum van het evenement zelf
   gebruiken, niet de publicatiedatum van het bericht.

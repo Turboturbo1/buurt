@@ -13,7 +13,7 @@ export const site = {
   ],
 }
 
-// Navigation — `id` matches the section element id for smooth scrolling.
+// Navigation: `id` matches the section element id for smooth scrolling.
 export const nav = [
   { id: 'actueel', label: 'Actueel' },
   { id: 'de-buurt', label: 'De buurt' },
@@ -31,14 +31,14 @@ export const news = {
   eyebrow: 'Actueel',
   heading: 'Nieuws en updates uit de buurt',
   intro:
-    'Blijf op de hoogte van wat er speelt in Wassenaar-Duyndigt — van bestuursbesluiten tot buurtactiviteiten.',
+    'Blijf op de hoogte van wat er speelt in Wassenaar-Duyndigt, van bestuursbesluiten tot buurtactiviteiten.',
   items: [
     {
       date: '30 juli 2026',
       tag: 'Website',
       title: 'Vernieuwde website voor de buurt',
       excerpt:
-        'De buurtvereniging heeft een nieuwe website. Naast nieuws uit de buurt vindt u hier voortaan de gecombineerde agenda van alle verenigingen in en om de buurt en de officiële bekendmakingen van de gemeente — alles op één plek, dagelijks bijgewerkt.',
+        'De buurtvereniging heeft een nieuwe website. Naast nieuws uit de buurt vindt u hier voortaan de gecombineerde agenda van alle verenigingen in en om de buurt en de officiële bekendmakingen van de gemeente. Alles op één plek, dagelijks bijgewerkt.',
     },
     {
       date: '23 juli 2026',
@@ -91,7 +91,7 @@ export const neighbourhood = {
       {
         sport: 'Golf',
         name: 'Golfpark Groendael',
-        location: 'Groenendaal 3, Wassenaar — op introductie',
+        location: 'Groenendaal 3, Wassenaar (op introductie)',
         links: [{ label: 'groendael.nl', url: 'https://groendael.nl' }],
       },
       {
@@ -143,7 +143,7 @@ export const neighbourhood = {
       },
       {
         sport: 'Voetbal',
-        name: 'RKSV Graaf Willem II – VAC',
+        name: 'RKSV Graaf Willem II - VAC',
         location: 'Buurtweg',
         links: [{ label: 'graafwillem.nl', url: 'https://graafwillem.nl' }],
       },
@@ -155,7 +155,7 @@ export const neighbourhood = {
     items: [
       {
         name: 'Landgoed Duindigt',
-        details: 'Duindigt 1, Wassenaar — buitenplaats met natuurterreinen, sportvelden en woningen',
+        details: 'Duindigt 1, Wassenaar. Buitenplaats met natuurterreinen, sportvelden en woningen',
         links: [{ label: 'duindigt.com', url: 'https://duindigt.com' }],
       },
       {
@@ -202,7 +202,7 @@ export const principles = {
       icon: 'renbaan',
       title: 'Renbaan Duindigt',
       description:
-        'We volgen de ontwikkelingen rond de renbaan op de voet — van evenementen en geluid tot de woningbouwplannen, het voorkeursrecht en de lopende procedures — en komen op voor de belangen van omwonenden.',
+        'We volgen de ontwikkelingen rond de renbaan op de voet: van evenementen en geluid tot de woningbouwplannen, het voorkeursrecht en de lopende procedures. Daarbij komen we op voor de belangen van omwonenden.',
     },
     {
       icon: 'verkeer',
@@ -243,7 +243,7 @@ export const announcements = {
   intro:
     'Overzicht van officiële bekendmakingen uit het Gemeenteblad en Provinciaal blad voor Waalsdorperlaan, Van Brienenlaan, Groenendaal en Buurtweg (vanaf nr. 136). Klik op een bekendmaking om deze op overheid.nl te bekijken.',
   filters: ['Alle', 'Waalsdorperlaan', 'Van Brienenlaan', 'Groenendaal', 'Buurtweg'],
-  updatedNote: 'Laatst bijgewerkt: 27 jul. 2026 — momentopname van officiële bekendmakingen.',
+  updatedNote: 'Laatst bijgewerkt: 27 jul. 2026, momentopname van officiële bekendmakingen.',
   overheidUrl: 'https://www.overheid.nl',
   items: [
     {
@@ -251,16 +251,16 @@ export const announcements = {
       type: 'Gemeenteblad',
       street: 'Waalsdorperlaan',
       title:
-        'Aangevraagde omgevingsvergunning — Erewacht Defensie en Politie op Renbaan Duindigt',
+        'Aangevraagde omgevingsvergunning: Erewacht Defensie en Politie op Renbaan Duindigt',
       detail:
-        'Waalsdorperlaan 29, Wassenaar — faciliteren, trainen en onderbrengen (kenmerk Z/26/112898)',
+        'Waalsdorperlaan 29, Wassenaar. Faciliteren, trainen en onderbrengen (kenmerk Z/26/112898)',
       source: 'Gemeente Wassenaar · Gemeenteblad 2026, nr. 360004',
     },
     {
       date: '6 jul. 2026',
       type: 'Gemeenteblad',
       street: 'Van Brienenlaan',
-      title: 'Aangevraagde omgevingsvergunning — plaatsen van een dakkapel',
+      title: 'Aangevraagde omgevingsvergunning: plaatsen van een dakkapel',
       detail: 'Van Brienenlaan 8, Wassenaar (kenmerk Z/26/112473)',
       source: 'Gemeente Wassenaar · Gemeenteblad 2026, nr. 321100',
     },
@@ -269,23 +269,23 @@ export const announcements = {
       type: 'Gemeenteblad',
       street: 'Waalsdorperlaan',
       title:
-        'Evenementenvergunning verleend — Chiquefeesten (koers met feest) bij Renbaan Duindigt',
-      detail: 'Waalsdorperlaan 29 — Bem’s, 4/13/16/18/19 juli 2026, 14.00–21.00 uur',
+        'Evenementenvergunning verleend: Chiquefeesten (koers met feest) bij Renbaan Duindigt',
+      detail: 'Waalsdorperlaan 29, Bem’s, 4/13/16/18/19 juli 2026, 14.00 tot 21.00 uur',
       source: 'Gemeente Wassenaar · Gemeenteblad 2026, nr. 317599',
     },
     {
       date: '30 jun. 2026',
       type: 'Gemeenteblad',
       street: 'Waalsdorperlaan',
-      title: 'Kennisgeving toernooi — TC Park Marlot',
-      detail: 'Waalsdorperlaan 4B — toernooi in de periode 12 t/m 19 juli 2026',
+      title: 'Kennisgeving toernooi: TC Park Marlot',
+      detail: 'Waalsdorperlaan 4B, toernooi in de periode 12 t/m 19 juli 2026',
       source: 'Gemeente Wassenaar · Gemeenteblad 2026, nr. 310673',
     },
     {
       date: '22 jun. 2026',
       type: 'Gemeenteblad',
       street: 'Van Brienenlaan',
-      title: 'Aangevraagde omgevingsvergunning — poolhouse ongefundeerd naast zwembad',
+      title: 'Aangevraagde omgevingsvergunning: poolhouse ongefundeerd naast zwembad',
       detail: 'Van Brienenlaan 22, Wassenaar (kenmerk Z/26/112138)',
       source: 'Gemeente Wassenaar · Gemeenteblad 2026, nr. 296268',
     },
@@ -294,7 +294,7 @@ export const announcements = {
       type: 'Gemeenteblad',
       street: 'Waalsdorperlaan',
       title:
-        'Conceptbesluit alcoholvergunning — para commercieel horecabedrijf Tennispark Marlot',
+        'Conceptbesluit alcoholvergunning: para commercieel horecabedrijf Tennispark Marlot',
       detail: 'Waalsdorperlaan 4B',
       source: 'Gemeente Wassenaar · Gemeenteblad 2026, nr. 224957',
     },
@@ -318,11 +318,6 @@ export const association = {
       ],
     },
     {
-      title: 'Statuten & reglement',
-      description:
-        'Onze statuten en het huishoudelijk reglement leggen vast hoe de vereniging werkt. De documenten zijn op te vragen bij het bestuur of te downloaden hieronder.',
-    },
-    {
       title: 'Lid worden',
       description:
         'Lid worden kan het hele jaar. Als lid ontvangt u de nieuwsbrief, hebt u stemrecht en draagt u bij aan een sterkere stem voor de buurt.',
@@ -340,7 +335,7 @@ export const contact = {
   eyebrow: 'Contact',
   heading: 'Bereik het bestuur of meld iets',
   intro:
-    'Heeft u een vraag, idee of een melding voor de buurt? Laat het ons weten — het bestuur leest elke inzending en neemt contact met u op.',
+    'Heeft u een vraag, idee of een melding voor de buurt? Laat het ons weten. Het bestuur leest elke inzending en neemt contact met u op.',
   // Inzendingen gaan via Web3Forms (web3forms.com) naar het adres waarvoor de
   // access key is aangemaakt. Key aanmaken: ga naar https://web3forms.com,
   // vul WassenaarDuyndigt@protonmail.com in en plak de key die je per mail
@@ -359,7 +354,7 @@ export const contact = {
 }
 
 export const footer = {
-  name: 'Our Neighbourhood Association',
-  madeWith: 'Made with ♥ by the community',
-  copyright: '© 2026 Neighbourhood Association. All rights reserved.',
+  name: 'Buurtvereniging Wassenaar-Duyndigt',
+  madeWith: 'Sinds 1974, voor en door de buurt',
+  copyright: '© 2026 Buurtvereniging Wassenaar-Duyndigt',
 }

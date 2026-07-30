@@ -8,7 +8,7 @@ import {
 } from 'lucide-react'
 import { principles } from '../data/content'
 
-// Icoon per onderwerp — de key komt uit `icon` in content.js.
+// Icoon per onderwerp; de key komt uit `icon` in content.js.
 const icons = {
   renbaan: Flag,
   verkeer: TrafficCone,

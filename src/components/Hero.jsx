@@ -48,7 +48,7 @@ export default function Hero() {
           onClick={() => goTab('actueel')}
           className="mt-10 flex w-full flex-col items-center gap-2 text-white/90 transition hover:text-white"
         >
-          <span className="text-xs uppercase tracking-[0.25em]">Explore</span>
+          <span className="text-xs uppercase tracking-[0.25em]">Ontdek de buurt</span>
           <ChevronDown className="animate-bounce" size={22} />
         </button>
       </div>

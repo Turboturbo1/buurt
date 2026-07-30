@@ -40,7 +40,7 @@ function todayISO() {
 }
 
 function formatTime(e) {
-  if (e.startTime && e.endTime) return `${e.startTime} – ${e.endTime}`
+  if (e.startTime && e.endTime) return `${e.startTime} tot ${e.endTime}`
   if (e.startTime) return `vanaf ${e.startTime}`
   return null
 }
@@ -237,7 +237,7 @@ function CalendarView({ list }) {
                     {shown.map((e, j) => {
                       const org = organisations[e.org]
                       const href = e.url || org.url
-                      const label = `${org.short} — ${e.title}${formatTime(e) ? ` (${formatTime(e)})` : ''}`
+                      const label = `${org.short}: ${e.title}${formatTime(e) ? ` (${formatTime(e)})` : ''}`
                       const chipClass =
                         'block w-full truncate rounded px-1.5 py-0.5 text-left text-[11px] leading-4 text-white transition hover:opacity-80'
                       return href ? (
@@ -276,7 +276,7 @@ function CalendarView({ list }) {
         </div>
       </div>
 
-      {/* Legend — only organisations that occur in the shown events */}
+      {/* Legend: only organisations that occur in the shown events */}
       <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-sage">
         {Object.entries(organisations)
           .filter(([key]) => list.some((e) => e.org === key))
@@ -303,7 +303,7 @@ export default function Agenda() {
   // halen we het bij het openen (en via de vernieuwknop) op.
   const [external, setExternal] = useState([])
   const [updatedAt, setUpdatedAt] = useState(null)
-  // Moment van de laatste (her)controle — het bestand zelf verandert alleen
+  // Moment van de laatste (her)controle; het bestand zelf verandert alleen
   // wanneer de dagelijkse update-taak nieuwe data schrijft.
   const [checkedAt, setCheckedAt] = useState(null)
   const [status, setStatus] = useState('loading') // loading | live | error

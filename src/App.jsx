@@ -28,10 +28,9 @@ export default function App() {
   const goTab = useCallback((id) => {
     if (!SECTIONS[id]) return
     setActive(id)
-    // Bring the freshly-rendered section into view, under the sticky tab bar.
-    requestAnimationFrame(() => {
-      document.getElementById('tab-content')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    })
+    // #tab-content is always mounted (only its contents swap), so scroll right
+    // away; its position under the sticky tab bar doesn't depend on the render.
+    document.getElementById('tab-content')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }, [])
 
   const ActiveSection = SECTIONS[active]

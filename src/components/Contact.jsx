@@ -93,7 +93,7 @@ export default function Contact() {
                 className="w-full rounded-xl border border-beige bg-white/70 px-4 py-3 text-ink outline-none transition focus:border-forest focus:ring-2 focus:ring-forest/20"
               />
             </div>
-            {/* Honeypot tegen spambots — mensen zien dit veld niet. */}
+            {/* Honeypot tegen spambots; mensen zien dit veld niet. */}
             <input
               type="checkbox"
               name="botcheck"

@@ -4,7 +4,7 @@
 //
 //   Endpoint : https://repository.overheid.nl/sru
 //   Docs     : https://www.overheid.nl/help/officiele-bekendmakingen
-//   CORS     : Access-Control-Allow-Origin: * — safe to call from the browser,
+//   CORS     : Access-Control-Allow-Origin: *, safe to call from the browser,
 //              no backend proxy required (works in dev and production).
 //
 // The API returns SRU XML; we parse it in the browser with DOMParser and map it
@@ -15,7 +15,7 @@
 // tag each result so the filter chips work.
 export const STREETS = ['Waalsdorperlaan', 'Van Brienenlaan', 'Groenendaal', 'Buurtweg']
 
-const CREATOR = 'Wassenaar' // dt.creator — the municipality
+const CREATOR = 'Wassenaar' // dt.creator: the municipality
 const SRU_ENDPOINT = 'https://repository.overheid.nl/sru'
 
 const NS = {
@@ -26,7 +26,7 @@ const NS = {
 
 // Build the CQL query: all publications from the municipality mentioning any of
 // our streets. Multi-word streets are quoted so CQL treats them as a phrase.
-// NOTE: sorting must be done via the CQL `sortby` clause — the endpoint ignores
+// NOTE: sorting must be done via the CQL `sortby` clause; the endpoint ignores
 // the separate SRU `sortKeys` parameter, which silently yields an arbitrary
 // subset of records instead of the most recent ones.
 function buildQuery() {

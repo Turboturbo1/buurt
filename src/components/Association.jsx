@@ -1,8 +1,8 @@
-import { Users, FileText, UserPlus } from 'lucide-react'
+import { Users, UserPlus } from 'lucide-react'
 import { association as a } from '../data/content'
 import { useTabs } from '../context/tabs'
 
-const icons = [Users, FileText, UserPlus]
+const icons = [Users, UserPlus]
 
 export default function Association() {
   const { goTab } = useTabs()
@@ -14,7 +14,7 @@ export default function Association() {
           {a.heading}
         </h2>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           {a.cards.map((card, i) => {
             const Icon = icons[i % icons.length]
             return (

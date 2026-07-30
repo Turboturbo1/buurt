@@ -51,7 +51,7 @@ export const organisations = {
     color: '#CA8A04',
   },
   graafwillem: {
-    name: 'Graaf Willem II – VAC',
+    name: 'Graaf Willem II - VAC',
     short: 'Graaf Willem II',
     url: 'https://graafwillem.nl/jaarkalender',
     color: '#7C3AED',
@@ -70,7 +70,7 @@ export const organisations = {
   },
 }
 
-// Eigen activiteiten van de buurtvereniging — dit is site-content en wordt
+// Eigen activiteiten van de buurtvereniging. Dit is site-content en wordt
 // niet door de dagelijkse update-taak overschreven. Voeg hier events toe met
 // dezelfde velden als in public/events.json (org: 'buurt', plus optioneel
 // location); ze verschijnen dan vanzelf tussen de andere activiteiten.

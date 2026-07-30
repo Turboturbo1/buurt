@@ -68,7 +68,7 @@ export default function Announcements() {
         {status === 'error' && (
           <span className="inline-flex items-center gap-2 rounded-full bg-amber-500/10 px-3 py-1 font-medium text-amber-700">
             <AlertTriangle size={14} />
-            Live feed onbereikbaar — laatst bekende overzicht getoond
+            Live feed onbereikbaar, laatst bekende overzicht getoond
           </span>
         )}
         {status !== 'loading' && (
@@ -158,7 +158,7 @@ export default function Announcements() {
 
       <p className="mt-6 text-sm text-sage">
         {status === 'live' && fetchedAt
-          ? `Live opgehaald: ${fetchedAt.toLocaleString('nl-NL')} — bron: overheid.nl`
+          ? `Live opgehaald: ${fetchedAt.toLocaleString('nl-NL')} (bron: overheid.nl)`
           : a.updatedNote}
       </p>
       <a

@@ -10,7 +10,7 @@ import { neighbourhood } from '../data/content'
 // centrepiece, with Waalsdorperlaan / Buurtweg / Groenendaal / Van Brienenlaan
 // connecting the sports clubs around it.
 //
-// Positions live in the SPOTS array below — tweak cx/cy/points to move a club.
+// Positions live in the SPOTS array below; tweak cx/cy/points to move a club.
 // Club names must match `content.js` exactly; info and links are looked up
 // there so everything stays defined in one place.
 // -----------------------------------------------------------------------------
@@ -21,7 +21,7 @@ const SPOTS = [
   { name: 'Landgoed Duindigt', shape: { type: 'poly', points: '790,430 1010,470 1040,620 950,760 800,740 740,580' } },
   { name: 'Hockeyvereniging HGC', shape: { type: 'poly', points: '95,255 205,255 210,330 100,335' } },
   { name: 'Haagsche Country Club Groen-Geel', shape: { type: 'poly', points: '215,300 310,305 305,380 210,375' } },
-  { name: 'RKSV Graaf Willem II – VAC', shape: { type: 'poly', points: '95,345 200,345 195,420 100,420' } },
+  { name: 'RKSV Graaf Willem II - VAC', shape: { type: 'poly', points: '95,345 200,345 195,420 100,420' } },
   { name: 'The Hague Road Runners', shape: { type: 'circle', cx: 335, cy: 345, r: 27 } },
   { name: 'Gilde Sint Sebastiaen', shape: { type: 'circle', cx: 282, cy: 248, r: 23 } },
   { name: 'Manege Ten Hagen', shape: { type: 'circle', cx: 368, cy: 296, r: 24 } },
@@ -292,7 +292,7 @@ export default function BuurtMap() {
                 href={info?.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`${spot.name} — website openen`}
+                aria-label={`${spot.name}: website openen`}
                 onMouseEnter={(e) => showTip(spot, e)}
                 onMouseLeave={() => setHover(null)}
                 onFocus={(e) => showTip(spot, e)}
@@ -338,7 +338,7 @@ export default function BuurtMap() {
       )}
 
       <p className="border-t border-beige px-5 py-3 text-xs text-sage">
-        Illustratieve kaart van de buurt — beweeg over een vlak voor info, klik om naar de website te gaan.
+        Illustratieve kaart van de buurt. Beweeg over een vlak voor info, klik om naar de website te gaan.
       </p>
     </div>
   )
