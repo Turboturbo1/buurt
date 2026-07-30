@@ -1,0 +1,617 @@
+{
+  "updatedAt": "2026-07-30T06:21:00+02:00",
+  "events": [
+    {
+      "org": "gemeente",
+      "date": "2026-09-07",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Fysieke Leefomgeving",
+      "description": "Vergadering van de raadscommissie Fysieke Leefomgeving.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/d3603733-950e-4b13-9d07-832f511c4d1b"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-09-08",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Bestuur en Middelen",
+      "description": "Vergadering van de raadscommissie Bestuur en Middelen.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/4f6e0aff-2a44-4a30-8cb1-78b1b72c48e0"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-09-09",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Mens & Maatschappij",
+      "description": "Vergadering van de raadscommissie Mens & Maatschappij.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/1e028537-2bb8-4f0b-8cd2-d7392f9e70d9"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-09-22",
+      "startTime": "19:30",
+      "endTime": "22:30",
+      "title": "Raadsvergadering",
+      "description": "Openbare vergadering van de gemeenteraad van Wassenaar.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/299b7de9-5a4b-4797-960d-8b771acffa0c"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-10-05",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Fysieke Leefomgeving",
+      "description": "Vergadering van de raadscommissie Fysieke Leefomgeving.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/accacf1d-59cf-49c4-a03b-e83e57837581"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-10-06",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Bestuur en Middelen",
+      "description": "Vergadering van de raadscommissie Bestuur en Middelen.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/4d4edd23-7140-4c41-afa2-6f4e62817507"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-10-07",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Mens & Maatschappij",
+      "description": "Vergadering van de raadscommissie Mens & Maatschappij.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/e532a4d8-b465-40ba-a7f4-e95d4ae8beab"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-10-27",
+      "startTime": "19:30",
+      "endTime": "22:30",
+      "title": "Raadsvergadering",
+      "description": "Openbare vergadering van de gemeenteraad van Wassenaar.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/773fc8c2-a7be-496a-852d-9cd8f50cdacd"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-11-09",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Fysieke Leefomgeving",
+      "description": "Vergadering van de raadscommissie Fysieke Leefomgeving.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/065aca55-e635-4c24-ad89-7f8bab48ad3f"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-11-10",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Bestuur en Middelen",
+      "description": "Vergadering van de raadscommissie Bestuur en Middelen.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/2128c07d-7d85-4127-a45f-404479fce463"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-11-11",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Mens & Maatschappij",
+      "description": "Vergadering van de raadscommissie Mens & Maatschappij.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/741942ef-f6b8-4e34-9065-e5d74a5e4685"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-11-24",
+      "startTime": "19:30",
+      "endTime": "22:30",
+      "title": "Raadsvergadering",
+      "description": "Openbare vergadering van de gemeenteraad van Wassenaar.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/27a54e44-5fc6-482e-bf42-85250295c851"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-11-30",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Fysieke Leefomgeving",
+      "description": "Vergadering van de raadscommissie Fysieke Leefomgeving.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/8cf079d7-93bd-4948-b308-07e1adeb4738"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-12-01",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Bestuur en Middelen",
+      "description": "Vergadering van de raadscommissie Bestuur en Middelen.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/642ffd8e-91e3-4aaf-9b6a-2927e28558a4"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-12-02",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "title": "Commissie Mens & Maatschappij",
+      "description": "Vergadering van de raadscommissie Mens & Maatschappij.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/cad2e038-bd25-4e0a-8d8f-c5c532262449"
+    },
+    {
+      "org": "gemeente",
+      "date": "2026-12-15",
+      "startTime": "19:30",
+      "endTime": "22:30",
+      "title": "Raadsvergadering",
+      "description": "Openbare vergadering van de gemeenteraad van Wassenaar.",
+      "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/3dc43944-6ea4-4392-a41c-2f44999d1bc9"
+    },
+    {
+      "org": "duindigt",
+      "date": "2026-07-31",
+      "startTime": "10:00",
+      "endTime": null,
+      "title": "Koers naar het weekend",
+      "description": "Draverijen op Duindigt om het weekend mee te starten.",
+      "url": "https://drafenrenbaanduindigt.eventgoose.com/events/q5dZlOpKPjxEzrJW"
+    },
+    {
+      "org": "duindigt",
+      "date": "2026-08-21",
+      "startTime": "10:00",
+      "endTime": null,
+      "title": "Sprintkampioen der vierjarigen",
+      "description": "Koersdag met de sprintkampioenschappen voor vierjarige dravers.",
+      "url": "https://drafenrenbaanduindigt.eventgoose.com/events/8qX7ZMx6p5oOg5DQ"
+    },
+    {
+      "org": "duindigt",
+      "date": "2026-09-20",
+      "startTime": "13:00",
+      "endTime": null,
+      "title": "Derby dag",
+      "description": "De grote Derby-dag op Duindigt met diverse ticket- en terrasarrangementen.",
+      "url": "https://drafenrenbaanduindigt.eventgoose.com/events/Q4aZe21eRg62rlkY"
+    },
+    {
+      "org": "duindigt",
+      "date": "2026-10-04",
+      "startTime": "14:00",
+      "endTime": null,
+      "title": "Duindigt Memorial Day koers",
+      "description": "Memorial Day-koersdag op Duindigt met vrije toegang en gereserveerde zitplaatsen.",
+      "url": "https://drafenrenbaanduindigt.eventgoose.com/events/yWmQaM6l4kPOX5wq"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-08-15",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "title": "HRR Backyard Ultra trainingssessie",
+      "description": "Trainingsdag voor de backyard ultra van de club.",
+      "url": "https://hagueroadrunners.nl/evenementen/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-08-30",
+      "startTime": null,
+      "endTime": null,
+      "title": "Zwemloop Wassenaar",
+      "description": "Zwemloop met afstanden van 5 en 10 km in Wassenaar.",
+      "url": "https://zwemloopwassenaar.nl/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-08-30",
+      "startTime": null,
+      "endTime": null,
+      "title": "Rovertsche-leij-trail",
+      "description": "Trailrun van 10–25 km in Poppel (Brabantse Trailserie).",
+      "url": "https://brabantsetrailserie.nl/rovertsche-leij-trail/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-09",
+      "startTime": "19:15",
+      "endTime": "20:00",
+      "title": "Clubwedstrijd",
+      "description": "Interne HRR-clubwedstrijd over 5 km in Den Haag.",
+      "url": "https://hagueroadrunners.nl/mc-events/clubwedstrijd-4/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-12",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "title": "Haagse beweegdag",
+      "description": "Gratis kennismaking met hardlopen voor Haagse vijftigplussers.",
+      "url": "https://hagueroadrunners.nl/gratis-kennismaking-met-hardlopen-voor-haagse-vijftig-plussers/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-13",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "title": "Bunkerwandeling",
+      "description": "Wandeling met gids langs bunkers in de omgeving.",
+      "url": "https://hagueroadrunners.nl/evenementen/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-13",
+      "startTime": null,
+      "endTime": null,
+      "title": "Vlietloop",
+      "description": "Hardloopwedstrijd over 5 en 10 km in Voorschoten.",
+      "url": "https://www.vlietloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-20",
+      "startTime": null,
+      "endTime": null,
+      "title": "1 van de 4 Sparta",
+      "description": "10 km-wedstrijd in Den Haag, georganiseerd door AV Sparta.",
+      "url": "https://www.avsparta.nl/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-20",
+      "startTime": null,
+      "endTime": null,
+      "title": "Dam tot Damloop",
+      "description": "10 Engelse mijl van Amsterdam naar Zaandam.",
+      "url": "https://www.nndamloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-26",
+      "startTime": null,
+      "endTime": null,
+      "title": "Rijk Zwaanloop",
+      "description": "Wedstrijd over 5 km en 10 Engelse mijl in De Lier.",
+      "url": "https://www.rijkzwaanloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-26",
+      "startTime": null,
+      "endTime": null,
+      "title": "Zevenheuvelentrail",
+      "description": "Trailrun van 7–56 km in Nijmegen.",
+      "url": "https://zevenheuvelentrail.nl/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-09-27",
+      "startTime": null,
+      "endTime": null,
+      "title": "Berlin Marathon",
+      "description": "Internationale marathon (42,2 km) in Berlijn.",
+      "url": "https://www.bmw-berlin-marathon.com/en/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-10-11",
+      "startTime": null,
+      "endTime": null,
+      "title": "15 van Wassenaar",
+      "description": "Wegwedstrijd over 7,5 en 15 km in Wassenaar.",
+      "url": "https://de15vanwassenaar.nl/"
+    },
+    {
+      "org": "hrr",
+      "date": "2026-11-01",
+      "startTime": null,
+      "endTime": null,
+      "title": "Den Haag Marathon",
+      "description": "Marathonevenement met 5, 10, 21,1 en 42,2 km in Den Haag.",
+      "url": "https://marathonthehague.nl/"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-08-07",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-08-21",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-08-31",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "Kadervergadering",
+      "description": "Kadervergadering in het Sponsorhome.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-09-04",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-09-18",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-10-02",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-10-12",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "Kadervergadering",
+      "description": "Kadervergadering in het Sponsorhome.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-10-16",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-10-30",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-11-03",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "Bestuursvergadering",
+      "description": "Bestuursvergadering van SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-11-13",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-11-23",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "Kadervergadering",
+      "description": "Kadervergadering in het Sponsorhome.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-11-27",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-12-11",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2026-12-25",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2027-01-08",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2027-01-09",
+      "startTime": "10:30",
+      "endTime": "12:30",
+      "title": "Wandelclub koffie drinken",
+      "description": "Koffie drinken met de wandelclub in het Jeugdhonk.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "date": "2027-01-22",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-07-30",
+      "startTime": "19:30",
+      "endTime": "22:00",
+      "title": "Vergadering Golfbestuur",
+      "description": "Vergadering van het golfbestuur in de bestuurskamer.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-08-05",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "COM bouwvergadering",
+      "description": "Bouwvergadering in de bestuurskamer.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-08-15",
+      "startTime": "12:00",
+      "endTime": "18:00",
+      "title": "WK Hockey",
+      "description": "WK hockey kijken in het clubhuis.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-08-16",
+      "startTime": "09:30",
+      "endTime": "13:00",
+      "title": "Green Jacket (op invitatie)",
+      "description": "Golfbaan gesloten i.v.m. invitatiewedstrijd Green Jacket.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-08-19",
+      "startTime": "19:30",
+      "endTime": "22:00",
+      "title": "COM bouwvergadering",
+      "description": "Bouwvergadering in de bestuurskamer.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-09-02",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "COM bouwvergadering",
+      "description": "Bouwvergadering in de bestuurskamer.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-09-05",
+      "startTime": "10:00",
+      "endTime": "22:00",
+      "title": "Slotdag Cricket",
+      "description": "Slotdag van het cricketseizoen.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-09-07",
+      "startTime": "19:30",
+      "endTime": "22:00",
+      "title": "Scheidsrechterscursus",
+      "description": "Scheidsrechterscursus in het clubhuis.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-09-14",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "Countrybestuur vergadering",
+      "description": "Vergadering van het countrybestuur in de bestuurskamer.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-09-24",
+      "startTime": "19:30",
+      "endTime": "22:00",
+      "title": "Vergadering Golfbestuur",
+      "description": "Vergadering van het golfbestuur in de bestuurskamer.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "date": "2026-09-28",
+      "startTime": "19:30",
+      "endTime": "21:00",
+      "title": "ALV Groen-Geel",
+      "description": "Algemene ledenvergadering in het clubhuis.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "wvbn",
+      "date": "2026-08-01",
+      "startTime": "14:30",
+      "endTime": "16:00",
+      "title": "Indische Kumpulan",
+      "description": "De VIP Band speelt Molukse en Indonesische muziek uit de tempo doeloe op het Willem Royaardsplein.",
+      "url": "https://www.wvbn.nl/events/indische-kumpulan/"
+    },
+    {
+      "org": "wvbn",
+      "date": "2026-08-23",
+      "startTime": "14:30",
+      "endTime": null,
+      "title": "Natascha van Weezel en klezmermuziek",
+      "description": "Schrijfster Natascha van Weezel spreekt over zionisme versus antisemitisme, omlijst met klezmermuziek, in het mr. L.E. Visserhuis.",
+      "url": "https://www.wvbn.nl/events/natascha-van-weezel-en-klezmermuziek/"
+    },
+    {
+      "org": "wvbn",
+      "date": "2026-09-05",
+      "startTime": null,
+      "endTime": null,
+      "title": "112-dag Haagse Hout",
+      "description": "Hulpdiensten zoals politie, brandweer en ambulance presenteren zich aan het publiek met activiteiten voor het hele gezin.",
+      "url": "https://www.wvbn.nl/events/112-dag-haagse-hout/"
+    },
+    {
+      "org": "wvbn",
+      "date": "2026-09-07",
+      "startTime": "12:00",
+      "endTime": null,
+      "title": "29ste Invitational Golf Duinzicht",
+      "description": "Jaarlijks golftoernooi voor professionals op Golfclub Duinzicht, gratis toegankelijk voor publiek.",
+      "url": "https://www.wvbn.nl/events/29ste-invitational-golf-duinzicht/"
+    },
+    {
+      "org": "wvbn",
+      "date": "2026-09-19",
+      "startTime": "14:00",
+      "endTime": null,
+      "title": "Appeltaartconcert",
+      "description": "Mezzosopraan Karin Strobos en pianist Ernst Munneke geven een concert in de Duinzichtkerk, met appeltaart na afloop.",
+      "url": "https://www.wvbn.nl/events/appeltaartconcert/"
+    }
+  ]
+}

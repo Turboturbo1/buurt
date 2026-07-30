@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  /* Small uppercase label used above section headings */
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.2em] text-forest;
+  }
+  /* Constrained content column */
+  .section {
+    @apply mx-auto max-w-content px-6 py-24 md:px-10;
+  }
+}
+
+@layer utilities {
+  /* Hide the scrollbar on the horizontally scrollable tab bar */
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
