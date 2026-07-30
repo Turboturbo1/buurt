@@ -18,6 +18,30 @@ const fallbackItems = a.items.map((i) => ({
   streets: i.street ? [i.street] : [],
 }))
 
+// Laatst gelukte ophaalactie wordt in de browser bewaard, zodat we bij een
+// mislukte poging kunnen laten zien wanneer de feed echt voor het laatst is
+// opgehaald (in plaats van de datum van de statische momentopname).
+const CACHE_KEY = 'bekendmakingen-cache-v1'
+
+function readCache() {
+  try {
+    const { fetchedAt, items } = JSON.parse(localStorage.getItem(CACHE_KEY))
+    const when = new Date(fetchedAt)
+    if (!Array.isArray(items) || Number.isNaN(when.getTime())) return null
+    return { fetchedAt: when, items }
+  } catch {
+    return null
+  }
+}
+
+function writeCache(items, fetchedAt) {
+  try {
+    localStorage.setItem(CACHE_KEY, JSON.stringify({ fetchedAt: fetchedAt.toISOString(), items }))
+  } catch {
+    // localStorage kan vol of uitgeschakeld zijn; cache is optioneel.
+  }
+}
+
 export default function Announcements() {
   const [filter, setFilter] = useState('Alle')
   const [items, setItems] = useState([])
@@ -28,13 +52,22 @@ export default function Announcements() {
     setStatus('loading')
     try {
       const data = await fetchAnnouncements({ max: 25, signal })
+      const now = new Date()
       setItems(data)
       setStatus('live')
-      setFetchedAt(new Date())
+      setFetchedAt(now)
+      writeCache(data, now)
     } catch (err) {
       if (err.name === 'AbortError') return
       console.error('overheid.nl feed failed:', err)
-      setItems(fallbackItems) // graceful degradation
+      // Graceful degradation: eerst een eerder gelukt overzicht uit deze
+      // sessie, dan het bewaarde overzicht van een vorig bezoek, en pas
+      // daarna de statische momentopname.
+      const cache = readCache()
+      setItems((prev) =>
+        prev.length > 0 ? prev : cache?.items.length ? cache.items : fallbackItems,
+      )
+      if (cache) setFetchedAt((prev) => prev || cache.fetchedAt)
       setStatus('error')
     }
   }
@@ -47,6 +80,21 @@ export default function Announcements() {
 
   const visible =
     filter === 'Alle' ? items : items.filter((i) => i.streets.includes(filter))
+
+  // Bij een fout: wanneer is de feed voor het laatst met succes geraadpleegd?
+  // fetchedAt is de laatst gelukte ophaalactie (deze sessie of uit de cache
+  // van een vorig bezoek); zonder die informatie geldt het handmatig
+  // bijgehouden raadpleegmoment uit content.js. Pas als dat langer dan een
+  // dag geleden is, tonen we de oranje waarschuwing; anders alleen een
+  // neutrale "laatst bijgewerkt"-badge.
+  const lastUpdated = fetchedAt || new Date(a.feedLastChecked)
+  const isStale = Date.now() - lastUpdated.getTime() > 24 * 60 * 60 * 1000
+  const lastUpdatedLabel = lastUpdated.toLocaleString('nl-NL', {
+    day: 'numeric',
+    month: 'long',
+    hour: '2-digit',
+    minute: '2-digit',
+  })
 
   return (
     <section id="bekendmakingen" className="section">
@@ -65,12 +113,20 @@ export default function Announcements() {
             Live via overheid.nl
           </span>
         )}
-        {status === 'error' && (
-          <span className="inline-flex items-center gap-2 rounded-full bg-amber-500/10 px-3 py-1 font-medium text-amber-700">
-            <AlertTriangle size={14} />
-            Live feed onbereikbaar, laatst bekende overzicht getoond
-          </span>
-        )}
+        {status === 'error' &&
+          (isStale ? (
+            <span className="inline-flex items-center gap-2 rounded-full bg-amber-500/10 px-3 py-1 font-medium text-amber-700">
+              <AlertTriangle size={14} />
+              Live feed onbereikbaar (laatst geüpdatet {lastUpdatedLabel})
+            </span>
+          ) : (
+            <span className="inline-flex items-center gap-2 rounded-full bg-forest/10 px-3 py-1 font-medium text-forest">
+              <span className="relative flex h-2 w-2">
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-forest" />
+              </span>
+              Laatst bijgewerkt: {lastUpdatedLabel}
+            </span>
+          ))}
         {status !== 'loading' && (
           <button
             onClick={() => load()}
@@ -159,7 +215,9 @@ export default function Announcements() {
       <p className="mt-6 text-sm text-sage">
         {status === 'live' && fetchedAt
           ? `Live opgehaald: ${fetchedAt.toLocaleString('nl-NL')} (bron: overheid.nl)`
-          : a.updatedNote}
+          : fetchedAt
+            ? `Laatst opgehaald: ${fetchedAt.toLocaleString('nl-NL')} (bron: overheid.nl)`
+            : a.updatedNote}
       </p>
       <a
         href="https://zoek.officielebekendmakingen.nl"

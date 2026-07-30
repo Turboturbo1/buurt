@@ -72,6 +72,7 @@ export const organisations = {
 
 // Eigen activiteiten van de buurtvereniging. Dit is site-content en wordt
 // niet door de dagelijkse update-taak overschreven. Voeg hier events toe met
-// dezelfde velden als in public/events.json (org: 'buurt', plus optioneel
-// location); ze verschijnen dan vanzelf tussen de andere activiteiten.
+// dezelfde velden als in public/events.json (org: 'buurt', audience:
+// 'publiek' of 'intern', plus optioneel location); ze verschijnen dan
+// vanzelf tussen de andere activiteiten.
 export const buurtEvents = []

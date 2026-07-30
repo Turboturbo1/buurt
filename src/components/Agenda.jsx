@@ -6,10 +6,11 @@ import {
   ChevronRight,
   Clock,
   ExternalLink,
+  Globe,
   List,
   Loader2,
   MapPin,
-  RefreshCw,
+  Users,
 } from 'lucide-react'
 import { agenda } from '../data/content'
 import { organisations, buurtEvents } from '../data/events'
@@ -299,42 +300,38 @@ function CalendarView({ list }) {
 export default function Agenda() {
   const [view, setView] = useState('list') // 'list' | 'calendar'
   const [filter, setFilter] = useState('alle')
+  const [audience, setAudience] = useState('alle') // 'alle' | 'publiek' | 'intern'
   // /events.json wordt dagelijks ververst door de geplande update-taak; hier
-  // halen we het bij het openen (en via de vernieuwknop) op.
+  // halen we het één keer bij het openen op.
   const [external, setExternal] = useState([])
   const [updatedAt, setUpdatedAt] = useState(null)
-  // Moment van de laatste (her)controle; het bestand zelf verandert alleen
-  // wanneer de dagelijkse update-taak nieuwe data schrijft.
-  const [checkedAt, setCheckedAt] = useState(null)
   const [status, setStatus] = useState('loading') // loading | live | error
 
-  async function load() {
-    setStatus('loading')
-    try {
-      const res = await fetch('/events.json', { cache: 'no-store' })
-      if (!res.ok) throw new Error(`events.json gaf status ${res.status}`)
-      const data = await res.json()
-      setExternal(Array.isArray(data.events) ? data.events : [])
-      setUpdatedAt(data.updatedAt || null)
-      setCheckedAt(new Date())
-      setStatus('live')
-    } catch (err) {
-      console.error('events.json laden mislukt:', err)
-      setStatus('error')
-    }
-  }
-
   useEffect(() => {
+    async function load() {
+      try {
+        const res = await fetch('/events.json', { cache: 'no-store' })
+        if (!res.ok) throw new Error(`events.json gaf status ${res.status}`)
+        const data = await res.json()
+        setExternal(Array.isArray(data.events) ? data.events : [])
+        setUpdatedAt(data.updatedAt || null)
+        setStatus('live')
+      } catch (err) {
+        console.error('events.json laden mislukt:', err)
+        setStatus('error')
+      }
+    }
     load()
   }, [])
 
   const allEvents = useMemo(() => [...buurtEvents, ...external], [external])
 
-  const filtered = useMemo(
-    () =>
-      sortEvents(filter === 'alle' ? allEvents : allEvents.filter((e) => e.org === filter)),
-    [allEvents, filter],
-  )
+  const filtered = useMemo(() => {
+    let list = filter === 'alle' ? allEvents : allEvents.filter((e) => e.org === filter)
+    // Events zonder audience-veld (oudere feed) tellen als publiek.
+    if (audience !== 'alle') list = list.filter((e) => (e.audience || 'publiek') === audience)
+    return sortEvents(list)
+  }, [allEvents, filter, audience])
 
   // Row view only shows what's still to come; the calendar can browse history.
   const upcoming = useMemo(() => {
@@ -376,46 +373,51 @@ export default function Agenda() {
             })}
           </span>
         )}
-        {status === 'live' && checkedAt && (
-          <span className="text-sage">
-            Gecontroleerd om{' '}
-            {checkedAt.toLocaleTimeString('nl-NL', { hour: '2-digit', minute: '2-digit' })}
-          </span>
-        )}
         {status === 'error' && (
           <span className="inline-flex items-center gap-2 rounded-full bg-amber-500/10 px-3 py-1 font-medium text-amber-700">
             <AlertTriangle size={14} />
             Agenda-overzicht kon niet geladen worden
           </span>
         )}
-        {status !== 'loading' && (
-          <button
-            onClick={load}
-            className="inline-flex items-center gap-1.5 text-sage transition hover:text-forest"
-          >
-            <RefreshCw size={14} />
-            Vernieuwen
-          </button>
-        )}
       </div>
 
-      {/* View toggle */}
-      <div className="mt-8 inline-flex rounded-full border border-beige p-1">
-        {[
-          { id: 'list', label: 'Lijst', icon: List },
-          { id: 'calendar', label: 'Kalender', icon: CalendarDays },
-        ].map(({ id, label, icon: Icon }) => (
-          <button
-            key={id}
-            onClick={() => setView(id)}
-            className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm transition ${
-              view === id ? 'bg-forest text-white' : 'text-sage hover:text-forest'
-            }`}
-          >
-            <Icon size={15} />
-            {label}
-          </button>
-        ))}
+      {/* View toggle + publiek/intern filter */}
+      <div className="mt-8 flex flex-wrap items-center gap-3">
+        <div className="inline-flex rounded-full border border-beige p-1">
+          {[
+            { id: 'list', label: 'Lijst', icon: List },
+            { id: 'calendar', label: 'Kalender', icon: CalendarDays },
+          ].map(({ id, label, icon: Icon }) => (
+            <button
+              key={id}
+              onClick={() => setView(id)}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm transition ${
+                view === id ? 'bg-forest text-white' : 'text-sage hover:text-forest'
+              }`}
+            >
+              <Icon size={15} />
+              {label}
+            </button>
+          ))}
+        </div>
+        <div className="inline-flex rounded-full border border-beige p-1">
+          {[
+            { id: 'alle', label: 'Alles', icon: null },
+            { id: 'publiek', label: 'Publiek', icon: Globe },
+            { id: 'intern', label: 'Intern', icon: Users },
+          ].map(({ id, label, icon: Icon }) => (
+            <button
+              key={id}
+              onClick={() => setAudience(id)}
+              className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm transition ${
+                audience === id ? 'bg-forest text-white' : 'text-sage hover:text-forest'
+              }`}
+            >
+              {Icon && <Icon size={15} />}
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
 
       {/* Organisation filter */}

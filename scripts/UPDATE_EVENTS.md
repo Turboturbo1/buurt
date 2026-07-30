@@ -16,6 +16,7 @@ tijdens het gebruik opgehaald.
   "events": [
     {
       "org": "<key, zie hieronder>",
+      "audience": "publiek of intern (zie regels)",
       "date": "yyyy-mm-dd",
       "endDate": "yyyy-mm-dd (alleen bij meerdaags, anders weglaten)",
       "startTime": "HH:MM of null",
@@ -37,6 +38,15 @@ tijdens het gebruik opgehaald.
    - Privé-verhuur van clubhuizen (bruiloften, privéfeesten, "Feest <naam>",
      bridgeavonden van particulieren) overslaan; verenigingsactiviteiten zoals
      ALV's, cursussen, toernooien en sportdagen wél opnemen.
+   - `audience` per event invullen (de site filtert hierop):
+     - `intern`: activiteiten voor leden of de eigen organisatie, zoals
+       bestuurs-, kader- en commissievergaderingen, ALV's, cursussen,
+       clubinterne wedstrijden/trainingen en clubuitjes.
+     - `publiek`: alles wat vrij toegankelijk of voor buitenstaanders
+       interessant is, zoals koersdagen, open wedstrijden en toernooien,
+       concerten, buurtevenementen en openbare raads- en
+       commissievergaderingen van de gemeente.
+     - Bij twijfel `publiek` gebruiken.
    - Als een bron onbereikbaar is of niets nieuws heeft: de bestaande events
      van die `org` uit het huidige `events.json` behouden (niet weggooien),
      behalve events in het verleden; die mogen altijd weg.

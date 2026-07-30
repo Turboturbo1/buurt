@@ -39,6 +39,15 @@ function textNS(el, ns, name) {
   return node ? node.textContent.trim() : ''
 }
 
+// De site gebruikt bewust geen em- of en-dashes; teksten van overheid.nl
+// bevatten ze wel eens. Tussen cijfers (reeksen) wordt het "tot", elders
+// een komma.
+function stripDashes(text) {
+  return text
+    .replace(/(\d)\s*[—–]\s*(\d)/g, '$1 tot $2')
+    .replace(/\s*[—–]\s*/g, ', ')
+}
+
 function parseRecords(xml) {
   const doc = new DOMParser().parseFromString(xml, 'application/xml')
   if (doc.getElementsByTagName('parsererror').length) {
@@ -50,15 +59,15 @@ function parseRecords(xml) {
   return records
     .map((rec) => {
       const id = textNS(rec, NS.dc, 'identifier')
-      const title = textNS(rec, NS.dc, 'title')
+      const title = stripDashes(textNS(rec, NS.dc, 'title'))
       const date = textNS(rec, NS.dc, 'modified') || textNS(rec, NS.dc, 'date')
-      const publication = textNS(rec, NS.ow, 'publicatienaam') // Gemeenteblad / Staatscourant
+      const publication = stripDashes(textNS(rec, NS.ow, 'publicatienaam')) // Gemeenteblad / Staatscourant
 
       // Prefer the human-readable "Rubriek" type, else the first type, else the
       // publication name.
       const types = Array.from(rec.getElementsByTagNameNS(NS.dc, 'type'))
       const rubriek = types.find((t) => (t.getAttribute('scheme') || '').includes('Rubriek'))
-      const type = (rubriek || types[0])?.textContent.trim() || publication
+      const type = stripDashes((rubriek || types[0])?.textContent.trim() || publication)
 
       // Canonical public page for this announcement.
       const hasVersion = rec.getElementsByTagNameNS(NS.dc, 'hasVersion')[0]
