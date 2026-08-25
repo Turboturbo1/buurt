@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-04T08:46:12+02:00",
+  "updatedAt": "2026-08-25T16:28:51+02:00",
   "events": [
     {
       "org": "gemeente",
@@ -18,7 +18,7 @@
       "startTime": "19:30",
       "endTime": "23:00",
       "title": "Commissie Bestuur en Middelen",
-      "description": "Openbare commissievergadering over bestuur, financiën, veiligheid en dienstverlening.",
+      "description": "Openbare commissievergadering over bestuur, financien, veiligheid en dienstverlening.",
       "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/4f6e0aff-2a44-4a30-8cb1-78b1b72c48e0"
     },
     {
@@ -58,7 +58,7 @@
       "startTime": "19:30",
       "endTime": "23:00",
       "title": "Commissie Bestuur en Middelen",
-      "description": "Openbare commissievergadering over bestuur, financiën, veiligheid en dienstverlening.",
+      "description": "Openbare commissievergadering over bestuur, financien, veiligheid en dienstverlening.",
       "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/4d4edd23-7140-4c41-afa2-6f4e62817507"
     },
     {
@@ -98,7 +98,7 @@
       "startTime": "19:30",
       "endTime": "23:00",
       "title": "Commissie Bestuur en Middelen",
-      "description": "Openbare commissievergadering over bestuur, financiën, veiligheid en dienstverlening.",
+      "description": "Openbare commissievergadering over bestuur, financien, veiligheid en dienstverlening.",
       "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/2128c07d-7d85-4127-a45f-404479fce463"
     },
     {
@@ -138,7 +138,7 @@
       "startTime": "19:30",
       "endTime": "23:00",
       "title": "Commissie Bestuur en Middelen",
-      "description": "Openbare commissievergadering over bestuur, financiën, veiligheid en dienstverlening.",
+      "description": "Openbare commissievergadering over bestuur, financien, veiligheid en dienstverlening.",
       "url": "https://wassenaar.bestuurlijkeinformatie.nl/Agenda/Index/642ffd8e-91e3-4aaf-9b6a-2927e28558a4"
     },
     {
@@ -164,16 +164,6 @@
     {
       "org": "duindigt",
       "audience": "publiek",
-      "date": "2026-08-21",
-      "startTime": "10:00",
-      "endTime": "13:00",
-      "title": "Sprintkampioen der vierjarigen",
-      "description": "Drafkoersdag op Duindigt met als hoogtepunt het sprintkampioenschap voor vierjarige paarden.",
-      "url": "https://drafenrenbaanduindigt.eventgoose.com/events/8qX7ZMx6p5oOg5DQ"
-    },
-    {
-      "org": "duindigt",
-      "audience": "publiek",
       "date": "2026-09-20",
       "startTime": "13:00",
       "endTime": null,
@@ -190,176 +180,6 @@
       "title": "Duindigt Memorial Day koers",
       "description": "Middagkoersdag op Duindigt in het teken van de jaarlijkse Memorial Day.",
       "url": "https://drafenrenbaanduindigt.eventgoose.com/events/yWmQaM6l4kPOX5wq"
-    },
-    {
-      "org": "hrr",
-      "audience": "intern",
-      "date": "2026-08-15",
-      "startTime": "09:00",
-      "endTime": "17:00",
-      "title": "HRR Backyard Ultra trainingssessie",
-      "description": "Trainingsdag van de Hague Road Runners ter voorbereiding op de Backyard Ultra.",
-      "url": "https://hagueroadrunners.nl/evenementen/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-08-30",
-      "startTime": null,
-      "endTime": null,
-      "title": "Zwemloop Wassenaar",
-      "description": "Combinatie van zwemmen en hardlopen in Wassenaar over 5 en 10 km.",
-      "url": "https://zwemloopwassenaar.nl/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-08-30",
-      "startTime": null,
-      "endTime": null,
-      "title": "Rovertsche-leij-trail",
-      "description": "Traillopen in Poppel over 10, 15, 21 en 25 km.",
-      "url": "https://brabantsetrailserie.nl/rovertsche-leij-trail/"
-    },
-    {
-      "org": "hrr",
-      "audience": "intern",
-      "date": "2026-09-09",
-      "startTime": "19:15",
-      "endTime": "20:00",
-      "title": "4e HRR Clubwedstrijd",
-      "description": "Vierde clubwedstrijd van de Hague Road Runners over 5 km in Den Haag.",
-      "url": "https://hagueroadrunners.nl/mc-events/clubwedstrijd-4/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-09-12",
-      "startTime": "11:00",
-      "endTime": "14:00",
-      "title": "Haagse beweegdag",
-      "description": "Gratis kennismaking met hardlopen voor Haagse vijftigplussers.",
-      "url": "https://hagueroadrunners.nl/gratis-kennismaking-met-hardlopen-voor-haagse-vijftig-plussers/"
-    },
-    {
-      "org": "hrr",
-      "audience": "intern",
-      "date": "2026-09-13",
-      "startTime": "13:00",
-      "endTime": "15:00",
-      "title": "Bunkerwandeling",
-      "description": "Wandeling langs de bunkers, georganiseerd vanuit het clubgebouw van de Hague Road Runners.",
-      "url": "https://hagueroadrunners.nl/evenementen/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-09-13",
-      "startTime": null,
-      "endTime": null,
-      "title": "Vlietloop",
-      "description": "Hardloopwedstrijd in Voorschoten over 5 km, 10 km en 10 Engelse mijl.",
-      "url": "https://www.vlietloop.nl/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-09-20",
-      "startTime": null,
-      "endTime": null,
-      "title": "1 van de 4 Sparta",
-      "description": "Wedstrijd uit het circuit 1 van de 4 bij AV Sparta in Den Haag over 5 en 10 km.",
-      "url": "https://www.avsparta.nl/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-09-20",
-      "startTime": null,
-      "endTime": null,
-      "title": "Dam tot Damloop",
-      "description": "Bekende loop van Amsterdam naar Zaandam over 10 Engelse mijl.",
-      "url": "https://www.nndamloop.nl/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-09-26",
-      "startTime": null,
-      "endTime": null,
-      "title": "Rijk Zwaanloop",
-      "description": "Hardloopwedstrijd in De Lier over 5 km en 10 Engelse mijl.",
-      "url": "https://www.rijkzwaanloop.nl/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-09-26",
-      "startTime": null,
-      "endTime": null,
-      "title": "Zevenheuvelentrail",
-      "description": "Traillopen in de heuvels bij Nijmegen over 7 tot 56 km.",
-      "url": "https://zevenheuvelentrail.nl/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-09-27",
-      "startTime": null,
-      "endTime": null,
-      "title": "Berlijn Marathon",
-      "description": "Internationale marathon van 42,2 km door Berlijn.",
-      "url": "https://www.bmw-berlin-marathon.com/en/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-10-11",
-      "startTime": null,
-      "endTime": null,
-      "title": "15 van Wassenaar",
-      "description": "Hardloopwedstrijd door Wassenaar over 7,5 en 15 km.",
-      "url": "https://de15vanwassenaar.nl/"
-    },
-    {
-      "org": "hrr",
-      "audience": "publiek",
-      "date": "2026-11-01",
-      "startTime": null,
-      "endTime": null,
-      "title": "Den Haag Marathon",
-      "description": "Marathonevenement in Den Haag met afstanden van 5, 10, 21,1 en 42,2 km.",
-      "url": "https://marathonthehague.nl/"
-    },
-    {
-      "org": "svc08",
-      "audience": "intern",
-      "date": "2026-08-06",
-      "startTime": "19:30",
-      "endTime": "21:30",
-      "title": "Sponsorcommissie",
-      "description": "Vergadering van de sponsorcommissie van SVC'08 in de commissiekamer.",
-      "url": "https://svc08.nl/agenda"
-    },
-    {
-      "org": "svc08",
-      "audience": "intern",
-      "date": "2026-08-06",
-      "startTime": "19:30",
-      "endTime": "22:30",
-      "title": "Bestuursvergadering",
-      "description": "Bestuursvergadering van SVC'08 in het Sponsorhome.",
-      "url": "https://svc08.nl/agenda"
-    },
-    {
-      "org": "svc08",
-      "audience": "publiek",
-      "date": "2026-08-21",
-      "startTime": "19:30",
-      "endTime": null,
-      "title": "Walking Football",
-      "description": "Walking Football op Sportpark SVC'08, aanvang 19:30 uur.",
-      "url": "https://svc08.nl/agenda"
     },
     {
       "org": "svc08",
@@ -379,6 +199,26 @@
       "endTime": null,
       "title": "Walking Football",
       "description": "Walking Football op Sportpark SVC'08, aanvang 19:30 uur.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "audience": "intern",
+      "date": "2026-09-07",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Teamavond SVC'08 O14-3",
+      "description": "Bijeenkomst van het team SVC'08 O14-3 in het Jeugdhonk.",
+      "url": "https://svc08.nl/agenda"
+    },
+    {
+      "org": "svc08",
+      "audience": "intern",
+      "date": "2026-09-21",
+      "startTime": "19:30",
+      "endTime": "21:30",
+      "title": "Sponsorcommissie",
+      "description": "Vergadering van de sponsorcommissie van SVC'08 in het Sponsorhome.",
       "url": "https://svc08.nl/agenda"
     },
     {
@@ -512,43 +352,233 @@
       "url": "https://svc08.nl/agenda"
     },
     {
-      "org": "groengeel",
-      "audience": "intern",
-      "date": "2026-08-05",
+      "org": "svc08",
+      "audience": "publiek",
+      "date": "2027-02-05",
       "startTime": "19:30",
-      "endTime": "21:30",
-      "title": "COM bouwvergadering",
-      "description": "Vergadering van de bouwcommissie in de bestuurskamer van Groen-Geel.",
-      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08, aanvang 19:30 uur.",
+      "url": "https://svc08.nl/agenda"
     },
     {
-      "org": "groengeel",
-      "audience": "intern",
-      "date": "2026-08-15",
-      "startTime": "12:00",
-      "endTime": "18:00",
-      "title": "WK Hockey",
-      "description": "Samen het WK hockey kijken in het clubhuis van Groen-Geel.",
-      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+      "org": "svc08",
+      "audience": "publiek",
+      "date": "2027-02-19",
+      "startTime": "19:30",
+      "endTime": null,
+      "title": "Walking Football",
+      "description": "Walking Football op Sportpark SVC'08, aanvang 19:30 uur.",
+      "url": "https://svc08.nl/agenda"
     },
     {
-      "org": "groengeel",
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-08-30",
+      "startTime": null,
+      "endTime": null,
+      "title": "Zwemloop Wassenaar",
+      "description": "Combinatie van zwemmen en hardlopen in Wassenaar over 5 en 10 km.",
+      "url": "https://zwemloopwassenaar.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-08-30",
+      "startTime": null,
+      "endTime": null,
+      "title": "Rovertsche-leij-trail",
+      "description": "Traillopen in Poppel over 10, 15, 21 en 25 km.",
+      "url": "https://brabantsetrailserie.nl/rovertsche-leij-trail/"
+    },
+    {
+      "org": "hrr",
       "audience": "intern",
-      "date": "2026-08-16",
+      "date": "2026-09-09",
+      "startTime": "19:15",
+      "endTime": "20:00",
+      "title": "4e HRR Clubwedstrijd",
+      "description": "Vierde clubwedstrijd van de Hague Road Runners over 5 km in Den Haag.",
+      "url": "https://hagueroadrunners.nl/mc-events/clubwedstrijd-4/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-12",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "title": "Haagse beweegdag",
+      "description": "Gratis kennismaking met hardlopen voor Haagse vijftigplussers.",
+      "url": "https://hagueroadrunners.nl/gratis-kennismaking-met-hardlopen-voor-haagse-vijftig-plussers/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-13",
+      "startTime": null,
+      "endTime": null,
+      "title": "Vlietloop",
+      "description": "Hardloopwedstrijd in Voorschoten over 5 km, 10 km en 10 Engelse mijl.",
+      "url": "https://www.vlietloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "intern",
+      "date": "2026-09-13",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "title": "Bunkerwandeling",
+      "description": "Wandeling langs de bunkers, georganiseerd vanuit het clubgebouw van de Hague Road Runners.",
+      "url": "https://hagueroadrunners.nl/evenementen/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-20",
+      "startTime": null,
+      "endTime": null,
+      "title": "1 van de 4 Sparta",
+      "description": "Wedstrijd uit het circuit 1 van de 4 bij AV Sparta in Den Haag over 5 en 10 km.",
+      "url": "https://www.avsparta.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-20",
+      "startTime": null,
+      "endTime": null,
+      "title": "Dam tot Damloop",
+      "description": "Bekende loop van Amsterdam naar Zaandam over 10 Engelse mijl.",
+      "url": "https://www.nndamloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-20",
       "startTime": "09:30",
-      "endTime": "13:00",
-      "title": "Green Jacket (op invitatie)",
-      "description": "Invitatiewedstrijd Green Jacket, waarvoor de golfbaan gesloten is voor overig spel.",
-      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+      "endTime": "10:30",
+      "title": "Start beginnerscursus",
+      "description": "Start van de beginnerscursus hardlopen van de Hague Road Runners.",
+      "url": "https://hagueroadrunners.nl/training/beginnerscursus/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-26",
+      "startTime": null,
+      "endTime": null,
+      "title": "Rijk Zwaanloop",
+      "description": "Hardloopwedstrijd in De Lier over 5 km en 10 Engelse mijl.",
+      "url": "https://www.rijkzwaanloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-26",
+      "startTime": null,
+      "endTime": null,
+      "title": "Zevenheuvelentrail",
+      "description": "Traillopen in de heuvels bij Nijmegen over 7 tot 56 km.",
+      "url": "https://zevenheuvelentrail.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-09-27",
+      "startTime": null,
+      "endTime": null,
+      "title": "Berlijn Marathon",
+      "description": "Internationale marathon van 42,2 km door Berlijn.",
+      "url": "https://www.bmw-berlin-marathon.com/en/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-10-11",
+      "startTime": null,
+      "endTime": null,
+      "title": "15 van Wassenaar",
+      "description": "Hardloopwedstrijd door Wassenaar over 7,5 en 15 km.",
+      "url": "https://de15vanwassenaar.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-11-01",
+      "startTime": null,
+      "endTime": null,
+      "title": "Den Haag Marathon",
+      "description": "Marathonevenement in Den Haag met afstanden van 5, 10, 21,1 en 42,2 km.",
+      "url": "https://marathonthehague.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-11-15",
+      "startTime": null,
+      "endTime": null,
+      "title": "Zevenheuvelenloop",
+      "description": "Bekende wegwedstrijd over 15 km in Nijmegen.",
+      "url": "https://zevenheuvelenloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-12-13",
+      "startTime": null,
+      "endTime": null,
+      "title": "Ter Speckeloop",
+      "description": "Wedstrijd uit het Zorg en Zekerheid Circuit in Lisse over 5, 10 en 15 km.",
+      "url": "https://www.zorgenzekerheidcircuit.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2026-12-13",
+      "startTime": null,
+      "endTime": null,
+      "title": "Bruggenloop",
+      "description": "Hardloopwedstrijd over 15 km langs de bruggen van Rotterdam.",
+      "url": "https://bruggenloop.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2027-01-03",
+      "startTime": null,
+      "endTime": null,
+      "title": "Nieuwjaarsloop Leiden",
+      "description": "Nieuwjaarsloop in Leiden over 5, 10 en 15 km.",
+      "url": "https://www.zorgenzekerheidcircuit.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2027-01-31",
+      "startTime": null,
+      "endTime": null,
+      "title": "Uithoorns Mooiste",
+      "description": "Wedstrijd uit het Zorg en Zekerheid Circuit in Uithoorn over 5, 10 en 15 km.",
+      "url": "https://www.zorgenzekerheidcircuit.nl/"
+    },
+    {
+      "org": "hrr",
+      "audience": "publiek",
+      "date": "2027-02-28",
+      "startTime": null,
+      "endTime": null,
+      "title": "Omloop Noordwijkerhout",
+      "description": "Wedstrijd uit het Zorg en Zekerheid Circuit in Noordwijkerhout over 5, 10 en 15 km.",
+      "url": "https://www.zorgenzekerheidcircuit.nl/"
     },
     {
       "org": "groengeel",
       "audience": "intern",
-      "date": "2026-08-19",
-      "startTime": "19:30",
-      "endTime": "22:00",
-      "title": "COM bouwvergadering",
-      "description": "Vergadering van de bouwcommissie in de bestuurskamer van Groen-Geel.",
+      "date": "2026-08-29",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "title": "Bespreking H1",
+      "description": "Bespreking van Heren 1 in de bestuurskamer van Groen-Geel.",
       "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
     },
     {
@@ -569,6 +599,16 @@
       "endTime": "22:00",
       "title": "Slotdag Cricket",
       "description": "Slotdag van het cricketseizoen bij Groen-Geel.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "audience": "publiek",
+      "date": "2026-09-06",
+      "startTime": "16:00",
+      "endTime": "23:00",
+      "title": "The Dansant",
+      "description": "Dansmiddag met live muziek in het clubhuis van Groen-Geel.",
       "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
     },
     {
@@ -622,14 +662,125 @@
       "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
     },
     {
+      "org": "groengeel",
+      "audience": "publiek",
+      "date": "2026-10-25",
+      "startTime": "16:00",
+      "endTime": "23:00",
+      "title": "The Dansant",
+      "description": "Dansmiddag met live muziek in het clubhuis van Groen-Geel.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "groengeel",
+      "audience": "publiek",
+      "date": "2026-11-22",
+      "startTime": "16:00",
+      "endTime": "23:00",
+      "title": "The Dansant",
+      "description": "Dansmiddag met live muziek in het clubhuis van Groen-Geel.",
+      "url": "https://groengeel.nl/index.php?page=1_Agenda&sid=5"
+    },
+    {
+      "org": "graafwillem",
+      "audience": "intern",
+      "date": "2026-08-24",
+      "endDate": "2026-08-28",
+      "startTime": null,
+      "endTime": null,
+      "title": "Voetbalkamp",
+      "description": "Voetbalkamp van Graaf Willem II VAC in de laatste week van de zomervakantie.",
+      "url": "https://graafwillem.nl/jaarkalender"
+    },
+    {
+      "org": "graafwillem",
+      "audience": "intern",
+      "date": "2026-08-31",
+      "startTime": null,
+      "endTime": null,
+      "title": "Start reguliere trainingen",
+      "description": "Start van de reguliere trainingen van Graaf Willem II VAC.",
+      "url": "https://graafwillem.nl/jaarkalender"
+    },
+    {
+      "org": "graafwillem",
+      "audience": "intern",
+      "date": "2026-09-01",
+      "startTime": null,
+      "endTime": null,
+      "title": "Informatiebijeenkomst JO15 tot JO19",
+      "description": "Informatiebijeenkomst voor coaches, trainers en leiders van JO15 tot en met JO19.",
+      "url": "https://graafwillem.nl/jaarkalender"
+    },
+    {
+      "org": "graafwillem",
+      "audience": "intern",
+      "date": "2026-09-02",
+      "startTime": null,
+      "endTime": null,
+      "title": "Informatiebijeenkomst JO8 tot JO12 en MO11",
+      "description": "Informatiebijeenkomst voor coaches, trainers en leiders van JO8 tot en met JO12 en MO11.",
+      "url": "https://graafwillem.nl/jaarkalender"
+    },
+    {
+      "org": "graafwillem",
+      "audience": "publiek",
+      "date": "2026-09-05",
+      "startTime": null,
+      "endTime": null,
+      "title": "Seizoensopening",
+      "description": "Opening van het seizoen met de ingebruikname van het nieuwe kunstgrasveld en pannaveldje.",
+      "url": "https://graafwillem.nl/jaarkalender"
+    },
+    {
+      "org": "graafwillem",
+      "audience": "intern",
+      "date": "2026-09-06",
+      "startTime": "09:45",
+      "endTime": null,
+      "title": "Start mini-training",
+      "description": "Start van de trainingen voor de mini's, met aansluitend een informatiebijeenkomst.",
+      "url": "https://graafwillem.nl/jaarkalender"
+    },
+    {
+      "org": "graafwillem",
+      "audience": "intern",
+      "date": "2026-09-08",
+      "startTime": null,
+      "endTime": null,
+      "title": "Informatiebijeenkomst JO13, JO14 en MO13 tot MO20",
+      "description": "Informatiebijeenkomst voor coaches, trainers en leiders van JO13, JO14 en MO13 tot en met MO20.",
+      "url": "https://graafwillem.nl/jaarkalender"
+    },
+    {
       "org": "wvbn",
       "audience": "publiek",
-      "date": "2026-08-23",
+      "date": "2026-08-25",
       "startTime": "14:30",
-      "endTime": null,
-      "title": "Natascha van Weezel en klezmermuziek",
-      "description": "Schrijfster Natascha van Weezel gaat in het mr. L.E. Visserhuis in gesprek over zionisme versus antisemitisme, omlijst met klezmermuziek.",
-      "url": "https://www.wvbn.nl/events/natascha-van-weezel-en-klezmermuziek/"
+      "endTime": "16:15",
+      "title": "Workshop Zingen in een GeheugenBuddyKoor",
+      "description": "Gratis kennismakingsworkshop in de kapel van HMC Bronovo voor mensen met geheugenklachten en ervaren koorzangers.",
+      "url": "https://www.wvbn.nl/events/workshop-zingen-in-een-geheugenbuddykoor/"
+    },
+    {
+      "org": "wvbn",
+      "audience": "publiek",
+      "date": "2026-08-27",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "title": "Bomenspeurtocht",
+      "description": "Speurtocht langs de bomen op landgoed Oostduin-Arendsdorp voor kinderen en hun begeleiders.",
+      "url": "https://www.wvbn.nl/events/bomenspeurtocht-2/"
+    },
+    {
+      "org": "wvbn",
+      "audience": "intern",
+      "date": "2026-09-02",
+      "startTime": "09:30",
+      "endTime": "15:00",
+      "title": "CCB55+ excursie naar Singer Laren",
+      "description": "Excursie van CCB55+ naar Museum Singer Laren voor de tentoonstelling Meesterwerken uit Le Havre.",
+      "url": "https://www.wvbn.nl/events/ccb55-excursie-naar-singer-laren/"
     },
     {
       "org": "wvbn",
@@ -654,11 +805,21 @@
     {
       "org": "wvbn",
       "audience": "publiek",
+      "date": "2026-09-11",
+      "startTime": "14:30",
+      "endTime": "16:15",
+      "title": "Nieuw GeheugenBuddyKoor",
+      "description": "Start van een meerstemmig koor in Bezuidenhout waarin zangers met geheugenklachten samen zingen met ervaren buddy's.",
+      "url": "https://www.wvbn.nl/events/nieuw-geheugenbuddykoor/"
+    },
+    {
+      "org": "wvbn",
+      "audience": "publiek",
       "date": "2026-09-12",
       "startTime": "12:00",
       "endTime": "18:00",
-      "title": "Muziek- en Poëziefestival",
-      "description": "Gratis cultureel festival op landgoed Oostduin-Arendsdorp met muziek, poëzie, rondleidingen en activiteiten voor kinderen.",
+      "title": "Muziek- en Poeziefestival",
+      "description": "Gratis cultureel festival op landgoed Oostduin-Arendsdorp met muziek, poezie, rondleidingen en activiteiten voor kinderen.",
       "url": "https://www.wvbn.nl/events/muziek-en-poeziefestival/"
     },
     {
@@ -670,6 +831,26 @@
       "title": "Appeltaartconcert",
       "description": "Mezzosopraan Karin Strobos en pianist Ernst Munneke verzorgen in de Duinzichtkerk een muziekmiddag van Bizet tot Piazzolla, gevolgd door appeltaart.",
       "url": "https://www.wvbn.nl/events/appeltaartconcert/"
+    },
+    {
+      "org": "wvbn",
+      "audience": "publiek",
+      "date": "2026-09-19",
+      "startTime": "15:30",
+      "endTime": "17:00",
+      "title": "Afternoon Tea Concert",
+      "description": "Eerste Afternoon Tea Concert van het seizoen met het Christelijk Residentie Mannenkoor onder leiding van John Bakker.",
+      "url": "https://www.wvbn.nl/events/afternoon-tea-concert/"
+    },
+    {
+      "org": "wvbn",
+      "audience": "publiek",
+      "date": "2026-11-06",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "title": "Stolpersteine schoonmaken",
+      "description": "Samen de Stolpersteine in het Benoordenhout schoonmaken, met verzamelen in het clubhuis van AWC.",
+      "url": "https://www.wvbn.nl/events/stolpersteine-schoonmaken/"
     }
   ]
 }
